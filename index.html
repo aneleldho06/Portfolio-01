@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders:opsz,wght@10..72,100..900&family=DynaPuff:wght@400..700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <script>
+        NekoType = "socks";  /* Change to another style if desired */
+    </script>
+    <h1 id="nl">
+        <script src="https://webneko.net/n20171213.js"></script>
+        <a href="https://webneko.net">Neko</a>
+    </h1>
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">My-Portfolio</a>
+            <button class="navbar-toggle">
+                <span class="span bar"></span>
+                <span class="span bar"></span>
+                <span class="span bar"></span>
+            </button>
+            <ul class="navbar-menu">
+                <li><a href="#">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact Me</a></li>
+                <li><a href="#connect">Socials</a></li>
+                <!-- <li><a href="#">Blog</a></li> -->
+                
+            </ul>
+        </div>
+    </nav>
+    <section class="hero">
+        <div class="hero-card">
+            <div class="hero-image">
+                <img src="messi.png" alt="">
+            </div>
+            <div class="hero-content">
+                <h1>Hi , I'm Anel Eldho</h1>
+                <p>
+                    B.Tech CSE Student passionate about
+        Web Development, Web3 and Hackathons.
+                </p>
+                <a href="#about">About Me</a>
+            </div>
+        </div>
+    </section>
+    <section id="about">
+        <div class="about-container">
+            <h2>About Me</h2>
+            <p class="about-text">
+            Hey! I'm Anel, a Computer Science student from Kerala
+            who loves turning ideas into projects.
+
+            Whether it's building websites, exploring Web3,
+            participating in hackathons, or learning new technologies,
+            I'm always curious about what's next.
+            <br>
+
+            When I'm not coding, you'll probably find me
+            brainstorming startup ideas, designing graphics,
+            travelling to tech events, or sharing my learning journey online.
+
+            </p>
+        <div class="stats-container">
+
+            <div class="stat-card">
+                <h3>🏆</h3>
+                <p>Hackathons</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>💻</h3>
+                <p>Web Developer</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>🚀</h3>
+                <p>Web3 Explorer</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>🎨</h3>
+                <p>Designer</p>
+            </div>
+
+            </div>
+    </div>
+    </section>
+    <section id="contact">
+
+    <div class="contact-container">
+
+        <h2>Contact Me </h2>
+
+        <p>
+            Have a project idea, collaboration, or just want to say hi?
+            Feel free to send me a message!
+        </p>
+
+        <!-- <form onsubmit="showMessage(event)">
+
+            <input
+                type="text"
+                placeholder="Your Name"
+                required
+            >
+
+            <input
+                type="email"
+                placeholder="Your Email"
+                required
+            >
+
+            <textarea
+                placeholder="Your Message"
+                rows="6"
+                required
+            ></textarea>
+
+            <button type="submit">
+                Send Message!
+            </button>
+
+        </form> -->
+        <form action="mailto:iamaneleldho@gmail.com" method="post" enctype="text/plain">
+
+            <input type="text" name="Name" placeholder="Your Name" required>
+
+            <input type="email" name="Email" placeholder="Your Email" required>
+
+            <textarea name="Message" placeholder="Your Message" rows="6" required></textarea>
+
+            <button type="submit">Send Message 🚀</button>
+
+        </form>
+
+    </div>
+    </section>
+    
+    <script>
+
+function showMessage(event){
+
+    event.preventDefault();
+
+    alert(
+        "Thank you for your message! \nI'll get back to you soon."
+    );
+
+}
+
+</script>
+<section id="connect">
+<footer>
+
+    <h3>Let's Connect </h3>
+
+    <div class="social-links">
+
+        <a
+        href="https://www.linkedin.com/in/aneleldho/"
+        target="_blank">
+
+        LinkedIn
+
+        </a>
+
+        <a
+        href="https://github.com/aneleldho06"
+        target="_blank">
+
+        GitHub
+
+        </a>
+
+    </div>
+
+    <p>
+        Thank you for visiting my Portfolio
+    </p>
+
+</footer>
+</section>
+
+</body>
+</html>
